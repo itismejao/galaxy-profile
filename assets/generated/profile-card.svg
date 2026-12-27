@@ -554,8 +554,8 @@
     </g>
     <g class="reveal" style="animation-delay:1.01s">
       <text x="470" y="231" xml:space="preserve" font-size="14" font-family="monospace"><tspan fill="#ffb020">&#183; </tspan><tspan fill="#ffb020" font-weight="bold">Languages.Programming:</tspan></text>
-      <text x="680.0" y="231" fill="#1a2332" font-size="14" font-family="monospace" letter-spacing="1">........</text>
-      <text x="964" y="231" text-anchor="end" fill="#00d4ff" font-size="14" font-family="monospace">Dart, Python, PHP, PLSQL</text>
+      <text x="680.0" y="231" fill="#1a2332" font-size="14" font-family="monospace" letter-spacing="1">...</text>
+      <text x="964" y="231" text-anchor="end" fill="#00d4ff" font-size="14" font-family="monospace">Dart, Python, PHP, JavaScript</text>
     </g>
     <g class="reveal" style="animation-delay:1.10s">
       <text x="470" y="253" xml:space="preserve" font-size="14" font-family="monospace"><tspan fill="#ffb020">&#183; </tspan><tspan fill="#ffb020" font-weight="bold">Languages.Human:</tspan></text>
@@ -606,8 +606,8 @@
     </g>
     <g class="reveal" style="animation-delay:2.27s">
       <text x="470" y="525" xml:space="preserve" font-size="14" font-family="monospace"><tspan fill="#ffb020">&#183; </tspan><tspan fill="#ffb020" font-weight="bold">Lines of Code:</tspan></text>
-      <text x="612.8" y="525" fill="#1a2332" font-size="14" font-family="monospace" letter-spacing="1">......</text>
-      <text x="678.4" y="525" xml:space="preserve" font-size="14" font-family="monospace"><tspan fill="#00d4ff">1,707,853</tspan><tspan fill="#94a3b8"> (</tspan><tspan fill="#3fb950">1,560,276++</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#f85149">147,577--</tspan><tspan fill="#94a3b8">)</tspan></text>
+      <text x="612.8" y="525" fill="#1a2332" font-size="14" font-family="monospace" letter-spacing="1">....</text>
+      <text x="661.6" y="525" xml:space="preserve" font-size="14" font-family="monospace"><tspan fill="#00d4ff">8,305,343</tspan><tspan fill="#94a3b8"> (</tspan><tspan fill="#3fb950">6,066,134++</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#f85149">2,239,209--</tspan><tspan fill="#94a3b8">)</tspan></text>
     </g>
 
   <rect class="cursor" x="470" y="531" width="9" height="16" fill="#00d4ff"/>
