@@ -166,7 +166,7 @@
     <g class="reveal" style="animation-delay:0.56s">
       <text x="470" y="128" xml:space="preserve" font-size="14" font-family="monospace"><tspan fill="#ffb020">&#183; </tspan><tspan fill="#ffb020" font-weight="bold">Dev.Uptime:</tspan></text>
       <text x="587.6" y="128" fill="#1a2332" font-size="14" font-family="monospace" letter-spacing="1">.......</text>
-      <text x="964" y="128" text-anchor="end" fill="#00d4ff" font-size="14" font-family="monospace">9 years, 6 months &#183; caffeine-powered</text>
+      <text x="964" y="128" text-anchor="end" fill="#00d4ff" font-size="14" font-family="monospace">9 years, 7 months &#183; caffeine-powered</text>
     </g>
     <g class="reveal" style="animation-delay:0.65s">
       <text x="470" y="150" xml:space="preserve" font-size="14" font-family="monospace"><tspan fill="#ffb020">&#183; </tspan><tspan fill="#ffb020" font-weight="bold">Host:</tspan></text>
@@ -238,7 +238,7 @@
     <g class="reveal" style="animation-delay:2.27s">
       <text x="470" y="525" xml:space="preserve" font-size="14" font-family="monospace"><tspan fill="#ffb020">&#183; </tspan><tspan fill="#ffb020" font-weight="bold">Lines of Code:</tspan></text>
       <text x="612.8" y="525" fill="#1a2332" font-size="14" font-family="monospace" letter-spacing="1">....</text>
-      <text x="661.6" y="525" xml:space="preserve" font-size="14" font-family="monospace"><tspan fill="#00d4ff">8,421,338</tspan><tspan fill="#94a3b8"> (</tspan><tspan fill="#3fb950">6,176,405++</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#f85149">2,244,933--</tspan><tspan fill="#94a3b8">)</tspan></text>
+      <text x="661.6" y="525" xml:space="preserve" font-size="14" font-family="monospace"><tspan fill="#00d4ff">8,428,758</tspan><tspan fill="#94a3b8"> (</tspan><tspan fill="#3fb950">6,183,682++</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#f85149">2,245,076--</tspan><tspan fill="#94a3b8">)</tspan></text>
     </g>
 
   <rect class="cursor" x="470" y="531" width="9" height="16" fill="#00d4ff"/>
